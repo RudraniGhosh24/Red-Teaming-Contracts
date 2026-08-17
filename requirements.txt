@@ -3,3 +3,4 @@ z3-solver==5.1.0.0
 pandas==2.3.3
 matplotlib
 altair==5.3.0
+scipy

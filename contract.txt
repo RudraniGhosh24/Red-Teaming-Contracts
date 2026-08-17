@@ -1,0 +1,16 @@
+MASTER LOGISTICS SERVICE LEVEL AGREEMENT (SLA)
+
+1. DELIVERY OBLIGATIONS
+The Provider agrees to transport and deliver the Goods to the Client's specified destination within a maximum transit time of 48 hours from the time of dispatch.
+
+2. LIQUIDATED DAMAGES FOR DELAY
+In the event that the Provider fails to deliver the Goods within the 48-hour period specified in Section 1, the Provider shall be liable to pay the Client a delay penalty. The penalty shall be calculated at a rate of $500.00 USD for each hour of delay beyond the initial 48 hours.
+
+3. LIABILITY CAP
+Notwithstanding any other provision in this Agreement, the total aggregate liability of the Provider for delay penalties under Section 2 shall not exceed the sum of $10,000.00 USD.
+
+4. FORCE MAJEURE
+Neither party shall be held liable for any delay or failure in performance under this Agreement if such delay or failure is directly caused by an Act of God, including but not limited to severe natural disasters such as Hurricanes. In the event of a documented Hurricane directly impacting the transit route, all delay penalties shall be waived.
+
+5. EXCUSABLE DELAY
+If the delay in delivery is caused primarily by third-party industrial action, specifically defined as Port Strikes, the Provider's maximum liability for delay penalties shall be capped at $2,000.00 USD, regardless of the duration of the delay. Routine mechanical failures, including vehicle breakdowns, do not constitute an Excusable Delay or Force Majeure.
